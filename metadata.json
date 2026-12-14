@@ -1,0 +1,6 @@
+{
+  "name": "CronoGym — Timer Intervalli",
+  "description": "Timer per allenamenti a intervalli in palestra, progettato per l'uso mobile con una mano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

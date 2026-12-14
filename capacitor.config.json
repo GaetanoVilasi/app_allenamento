@@ -1,0 +1,10 @@
+{
+  "appId": "com.cronogym.app",
+  "appName": "CronoGym",
+  "webDir": "dist",
+  "backgroundColor": "#09090b",
+  "android": {
+    "backgroundColor": "#09090b",
+    "allowMixedContent": false
+  }
+}
